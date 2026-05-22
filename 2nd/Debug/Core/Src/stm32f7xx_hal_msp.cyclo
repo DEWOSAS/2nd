@@ -1,0 +1,13 @@
+../Core/Src/stm32f7xx_hal_msp.c:66:6:HAL_MspInit	1
+../Core/Src/stm32f7xx_hal_msp.c:91:6:HAL_DAC_MspInit	2
+../Core/Src/stm32f7xx_hal_msp.c:129:6:HAL_DAC_MspDeInit	2
+../Core/Src/stm32f7xx_hal_msp.c:167:6:HAL_SPI_MspInit	2
+../Core/Src/stm32f7xx_hal_msp.c:205:6:HAL_SPI_MspDeInit	2
+../Core/Src/stm32f7xx_hal_msp.c:235:6:HAL_TIM_Encoder_MspInit	3
+../Core/Src/stm32f7xx_hal_msp.c:303:6:HAL_TIM_Base_MspInit	2
+../Core/Src/stm32f7xx_hal_msp.c:329:6:HAL_TIM_Encoder_MspDeInit	3
+../Core/Src/stm32f7xx_hal_msp.c:378:6:HAL_TIM_Base_MspDeInit	2
+../Core/Src/stm32f7xx_hal_msp.c:410:6:HAL_UART_MspInit	5
+../Core/Src/stm32f7xx_hal_msp.c:498:6:HAL_UART_MspDeInit	2
+../Core/Src/stm32f7xx_hal_msp.c:533:6:HAL_PCD_MspInit	3
+../Core/Src/stm32f7xx_hal_msp.c:588:6:HAL_PCD_MspDeInit	2
